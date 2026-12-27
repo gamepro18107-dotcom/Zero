@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero 會員</title>
+<style>
+:root{--bg:#f2f6f2;--card:#fff;--ink:#17231e;--sub:#718078;--line:#e3eae4;--main:#176b4a;--main2:#0d5037;--mint:#e8f3ec;--xmas:#a53b32;--shadow:0 12px 34px rgba(24,52,38,.08)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:radial-gradient(circle at 50% -5%,#dceee1 0,transparent 36%),var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.6;min-height:100vh}[hidden]{display:none!important}
+.logo{font-size:1.85rem;font-weight:850;letter-spacing:.2em;color:var(--main)}h2{font-size:1.2rem;margin:22px 0 14px;font-weight:800}input,button{font:inherit;border-radius:14px;padding:14px 15px;border:1px solid var(--line);transition:.18s ease}input{width:100%;background:#fbfcfb;color:var(--ink);margin-bottom:11px}input:focus{outline:none;border-color:#76a98b;box-shadow:0 0 0 4px rgba(23,107,74,.1)}button{background:#fff;color:var(--ink);cursor:pointer;font-weight:650}button:hover:not(:disabled){transform:translateY(-1px)}button.primary{background:linear-gradient(135deg,var(--main),var(--main2));border-color:var(--main);color:#fff;width:100%;box-shadow:0 8px 18px rgba(23,107,74,.18)}button:disabled{opacity:.45;cursor:not-allowed}:focus-visible{outline:2px solid var(--main);outline-offset:2px}.muted{color:var(--sub);font-size:.86rem}.promo{border:1px solid #f0d7d2;border-left:5px solid var(--xmas);background:#fff8f6;padding:12px 15px;margin:14px 0;color:var(--xmas);border-radius:14px;font-weight:650}.box{background:var(--card);border:1px solid rgba(220,230,222,.9);border-radius:22px;padding:20px;margin-bottom:14px;box-shadow:var(--shadow)}.bar{background:#fff;text-align:center;padding:12px 6px;border-radius:14px;overflow:auto;margin:12px 0}.bar svg{max-width:100%;height:auto}.row{display:flex;justify-content:space-between;gap:10px;align-items:center}#msg{position:fixed;left:16px;right:16px;bottom:92px;margin:auto;max-width:420px;background:#17231e;color:#fff;padding:13px 18px;border-radius:14px;text-align:center;z-index:9;box-shadow:var(--shadow)}main{max-width:480px;margin:auto;padding:26px 17px 112px}main>.row{padding:3px 4px 12px}#auth{margin-top:14vh;background:#fff;padding:26px;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow)}#auth:before{content:"WELCOME TO ZERO";display:block;color:var(--main);font-size:.72rem;letter-spacing:.2em;font-weight:800;margin-bottom:4px}#auth h2{margin-top:8px;font-size:1.55rem}#swap{border:0;background:transparent;color:var(--main);padding:10px 0}#home>h2{font-size:1.35rem;margin:16px 4px}.points{font-size:3.1rem;font-weight:850;letter-spacing:-.06em;color:var(--main);line-height:1.25;margin:8px 0}.used{opacity:.58}.actions{display:flex;gap:8px}.actions button{flex:1}.box>.muted:first-child{font-weight:700;color:var(--sub)}#home .box:first-of-type{background:linear-gradient(145deg,#fff,#f1f8f2);border-color:#d9e9dc}#home .box:nth-of-type(2){background:linear-gradient(135deg,#e7f3e9,#fff)}#refresh{width:100%;background:#fff;border-color:#d7e5da;color:var(--main);margin:2px 0 12px}nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:rgba(255,255,255,.94);backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));z-index:8}nav button{flex:1;border:0;border-radius:14px;padding:13px 8px;color:var(--sub);background:transparent;font-size:.88rem}nav button.on{color:var(--main);font-weight:800;background:var(--mint)}#couponList .box,#orderList .box{padding:17px}#couponList .bar{border:1px dashed #dce5dd}#logoutTop{padding:9px 14px;border-radius:999px;color:var(--main);background:#fff;border-color:#dce8df;font-size:.86rem}@media(max-width:380px){main{padding-left:12px;padding-right:12px}.box{padding:16px}.logo{font-size:1.55rem}}
+
+/* ZERO v1.3 — Apple × Starbucks premium membership */
+:root{
+ --bg:#f4f6f3;--card:#fff;--ink:#17231e;--sub:#718078;--line:#e4eae5;
+ --main:#075b40;--main2:#06452f;--mint:#e8f3ec;--xmas:#a53b32;
+ --shadow:0 16px 42px rgba(13,54,37,.075);
+}
+body{background:#f4f6f3;background-image:radial-gradient(ellipse at 50% -8%,#dceee1 0,transparent 36%);letter-spacing:-.01em}
+main{max-width:500px;padding:24px 18px calc(116px + env(safe-area-inset-bottom))}
+main>.row{padding:8px 4px 18px}
+.logo{font-size:1.7rem;letter-spacing:.25em;font-weight:900}
+#auth{margin-top:10vh;padding:30px;border-radius:28px;box-shadow:0 24px 65px rgba(13,54,37,.12);border:1px solid #e5ece6;position:relative;overflow:hidden}
+#auth:after{content:"";position:absolute;width:170px;height:170px;right:-75px;top:-70px;background:#e8f3ec;border-radius:50%;z-index:0}
+#auth>*{position:relative;z-index:1}
+#auth h2{font-size:1.65rem;margin:8px 0 22px}
+input{height:52px;border-radius:15px;background:#f8faf8}
+button.primary{min-height:52px;border-radius:15px;background:linear-gradient(135deg,#08734e,#06452f)}
+#swap{font-weight:750}
+#home>h2{font-size:1.45rem;margin:20px 4px 16px;color:#193e2e}
+#home .box{border-radius:24px;padding:22px;border:1px solid #e5ece6;box-shadow:var(--shadow)}
+#home .box:first-of-type{background:linear-gradient(145deg,#075b40,#063d2c);color:#fff;border:0;position:relative;overflow:hidden}
+#home .box:first-of-type:after{content:"ZERO MEMBER";position:absolute;right:18px;top:17px;color:rgba(255,255,255,.28);font-size:.64rem;letter-spacing:.2em;font-weight:850}
+#home .box:first-of-type .muted{color:rgba(255,255,255,.76)}
+#home .box:first-of-type .bar{margin-top:18px;padding:14px;border-radius:15px}
+#memberCodeText{color:rgba(255,255,255,.8)!important}
+#home .box:nth-of-type(2){background:#fff;border-color:#e5ece6}
+#home .box:nth-of-type(2) .muted:first-child{color:#64786c}
+.points{font-size:3.35rem;color:#075b40;font-weight:900}
+#refresh{height:50px;border-radius:15px;border:1px solid #dce8df;color:#075b40;font-weight:750}
+.promo{border-radius:16px;box-shadow:0 5px 16px rgba(13,54,37,.05)}
+nav{background:rgba(255,255,255,.94);border-top:1px solid #e5ece6;padding:9px 10px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -8px 28px rgba(20,50,33,.05)}
+nav button{border-radius:14px;font-weight:650}
+nav button.on{background:#e6f1e9;color:#075b40}
+#couponList .box,#orderList .box{border-radius:20px;border:1px solid #e5ece6;box-shadow:0 8px 24px rgba(13,54,37,.055)}
+#couponList .bar{border:1px dashed #cbdccf;background:#fff}
+#logoutTop{border-radius:999px;color:#075b40;border-color:#dce8df;font-weight:750}
+#msg{border-radius:16px;background:#153b2b;box-shadow:0 12px 30px rgba(0,0,0,.16)}
+@media(max-width:380px){main{padding-left:13px;padding-right:13px}#auth{padding:23px}.points{font-size:2.9rem}}
+
+</style></head>
+<body><main>
+<div class="row"><div class="logo">Zero</div><button id="logoutTop" hidden>登出</button></div>
+<div class="promo" id="promo" hidden></div>
+<section id="auth"><h2 id="authTitle">登入</h2><input id="name" placeholder="名字" autocomplete="name" maxlength="30" hidden><input id="email" type="email" placeholder="電郵" autocomplete="email" maxlength="254"><input id="password" type="password" placeholder="密碼（最少 8 個字元）" autocomplete="current-password"><button class="primary" id="go">登入</button><p style="margin-top:12px"><button id="swap">未有帳號？註冊</button></p></section>
+<section id="home" hidden><h2 id="hello"></h2><div class="box"><div class="muted">付款前出示會員條碼</div><div class="bar"><svg id="memberBar"></svg></div><div class="muted" id="memberCodeText" style="text-align:center"></div></div><div class="box"><div class="muted">我的積分</div><div class="points" id="points">0</div><div class="muted">消費每 $1 得 1 分（按實付金額計算）</div></div><button id="refresh">更新資料</button></section>
+<section id="coupons" hidden><h2>我的優惠券</h2><div id="couponList"></div></section>
+<section id="history" hidden><h2>消費紀錄</h2><div id="orderList"></div></section>
+</main><nav id="nav" hidden><button data-p="home">會員</button><button data-p="coupons">優惠券</button><button data-p="history">紀錄</button></nav><div id="msg" role="status" aria-live="polite" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.5/JsBarcode.all.min.js"></script>
+<script>
+// 部署 Apps Script 後，將同一個 /exec 網址貼在此處
+const API='PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;}
+let msgTimer,isReg=false,token=null,currentProfile=null;
+try{token=localStorage.getItem('zero_token');}catch(e){}
+function toast(t){$('msg').textContent=t;$('msg').hidden=false;clearTimeout(msgTimer);msgTimer=setTimeout(()=>$('msg').hidden=true,3500);}
+async function api(action,data={}){
+ if(!API.startsWith('https://')||API.includes('PASTE_'))throw new Error('尚未設定 Apps Script 網址');
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);let response,j;
+ try{response=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action},data)),signal:controller.signal});if(!response.ok)throw new Error('伺服器回應錯誤');j=await response.json();}
+ catch(e){if(e.name==='AbortError')throw new Error('連線逾時，請稍後再試');if(e.message==='伺服器回應錯誤')throw e;throw new Error('連線失敗，請檢查網絡');}
+ finally{clearTimeout(timer);}
+ if(!j||!j.ok)throw new Error(j&&j.error?j.error:'伺服器資料格式不正確');return j.data;
+}
+function show(page){['auth','home','coupons','history'].forEach(s=>$(s).hidden=s!==page);$('nav').hidden=page==='auth';$('logoutTop').hidden=page==='auth';document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===page));}
+function barcode(svg,code){if(!window.JsBarcode)throw new Error('條碼工具未能載入，請重新整理');JsBarcode(svg,String(code),{format:'CODE128',width:2,height:76,margin:10,background:'#fff',lineColor:'#000',displayValue:true,fontSize:14});}
+function render(u){
+ currentProfile=u;$('hello').textContent=(u.name||'會員')+'，你好';$('points').textContent=Number(u.points||0).toLocaleString('zh-HK');$('memberCodeText').textContent=u.code||'';barcode($('memberBar'),u.code);
+ const promo=u.promo||{};$('promo').hidden=!promo.active;$('promo').textContent=promo.active?(promo.name+'（'+promo.start+' 至 '+promo.end+'）'):'';
+ const coupons=Array.isArray(u.coupons)?u.coupons:[];$('couponList').replaceChildren();
+ coupons.forEach(c=>{const d=el('div',null,'box'+(c.status==='unused'?'':' used'));d.append(el('strong','免單優惠券'));if(c.status==='unused'){const w=el('div',null,'bar'),s=document.createElementNS('http://www.w3.org/2000/svg','svg');w.append(s);d.append(el('div','整張單免費，付款時出示','muted'),w);try{barcode(s,c.code);}catch(e){d.append(el('p','條碼載入失敗：'+c.code,'muted'));}}else d.append(el('div','已使用：'+(c.usedAt||'—'),'muted'));$('couponList').append(d);});
+ if(!coupons.length)$('couponList').append(el('p','暫時沒有優惠券','muted'));
+ const orders=Array.isArray(u.orders)?u.orders:[];$('orderList').replaceChildren();orders.forEach(o=>{const d=el('div',null,'box'),r=el('div',null,'row');r.append(el('strong','$'+Number(o.total||0).toFixed(2)),el('span','+'+Number(o.points||0)+' 分'));d.append(r,el('div',o.items||''),el('div',o.time||'','muted'));$('orderList').append(d);});
+ if(!orders.length)$('orderList').append(el('p','未有消費紀錄，下次付款時出示會員條碼即可累積積分','muted'));
+}
+async function load(){if(!token){show('auth');return false;}try{render(await api('me',{token}));return true;}catch(e){toast(e.message);if(e.message==='請重新登入')logout(false);return false;}}
+function logout(showMessage=true){token=null;currentProfile=null;try{localStorage.removeItem('zero_token');}catch(e){}$('password').value='';show('auth');if(showMessage)toast('已登出');}
+$('swap').onclick=()=>{isReg=!isReg;$('name').hidden=!isReg;$('authTitle').textContent=$('go').textContent=isReg?'註冊':'登入';$('password').autocomplete=isReg?'new-password':'current-password';$('swap').textContent=isReg?'已有帳號？登入':'未有帳號？註冊';};
+$('go').onclick=async()=>{$('go').disabled=true;try{const u=await api(isReg?'register':'login',{name:$('name').value.trim(),email:$('email').value.trim(),password:$('password').value});if(!u||!u.token)throw new Error('登入資料不完整');token=u.token;try{localStorage.setItem('zero_token',token);}catch(e){}render(u);show('home');$('password').value='';if(u.gotCoupon)toast('歡迎加入！已送你一張免單優惠券');}catch(e){toast(e.message);}finally{$('go').disabled=false;}};
+$('password').onkeydown=e=>{if(e.key==='Enter')$('go').click();};$('email').onkeydown=e=>{if(e.key==='Enter')$('password').focus();};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=async()=>{show(b.dataset.p);await load();});$('refresh').onclick=async()=>{if(await load())toast('已更新');};$('logoutTop').onclick=()=>logout();
+if(token){show('home');load();}else show('auth');
+</script></body></html>
